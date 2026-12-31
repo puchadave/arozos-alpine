@@ -1,10 +1,10 @@
 {
   "product": "webOwie_nodeOS",
   "artifact": "webowie-nodeos-x86_64.apk",
-  "status": "failure",
+  "status": "running",
   "alpine": "3.24",
   "architecture": "x86_64",
-  "source_commit": "cecb23beed158fb87a85d7aed69d58765f3f527f",
-  "workflow_run_id": "52746133574",
-  "finished_at_utc": "2026-12-30T12:11:15Z"
+  "source_commit": "d9c0adb286575b3b83899bb4f8b86a852d18e828",
+  "workflow_run_id": "52965593912",
+  "started_at_utc": "2026-12-31T12:35:13Z"
 }
